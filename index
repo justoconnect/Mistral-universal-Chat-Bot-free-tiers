@@ -1,1 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin Akue | Mistral AI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: linear-gradient(135deg, #6e48aa, #9d50bb);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        nav {
+            background: #333;
+            padding: 0.5rem;
+        }
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            margin: 0 1rem;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav ul li a:hover {
+            background: #575757;
+        }
+        main {
+            padding: 2rem 0;
+        }
+        section {
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #6e48aa;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem 0;
+            background: #333;
+            color: white;
+        }
+        .mistral-logo {
+            width: 100px;
+            height: auto;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Justin Akue</h1>
+            <p>Développeur & Passionné d'IA avec Mistral AI</p>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+        <section id="accueil">
+            <h2>Bienvenue</h2>
+            <p>
+                Je suis Justin Akue, un passionné de technologie et d'intelligence artificielle.
+                Je travaille avec <strong>Mistral AI</strong> pour explorer les possibilités de l'IA et du développement web.
+            </p>
+            <p>
+                Découvrez mes projets et mes contributions ci-dessous.
+            </p>
+        </section>
 
+        <section id="projets">
+            <h2>Mes Projets</h2>
+            <p>
+                Voici quelques projets sur lesquels je travaille avec Mistral AI :
+            </p>
+            <ul>
+                <li><strong>Projet 1 :</strong> Développement d'un chatbot intelligent.</li>
+                <li><strong>Projet 2 :</strong> Intégration de modèles d'IA dans des applications web.</li>
+                <li><strong>Projet 3 :</strong> Création de solutions pour automatiser des tâches avec l'IA.</li>
+            </ul>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+            <p>
+                Je suis basé au Gabon et je m'intéresse particulièrement à l'innovation technologique.
+                Mon objectif est de contribuer à des projets open-source et de partager mes connaissances avec la communauté.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>
+                Tu peux me contacter via :
+            </p>
+            <ul>
+                <li><strong>GitHub :</strong> <a href="https://github.com/ton-utilisateur" target="_blank">github.com/ton-utilisateur</a></li>
+                <li><strong>Email :</strong> <a href="mailto:ton-email@example.com">ton-email@example.com</a></li>
+                <li><strong>LinkedIn :</strong> <a href="https://linkedin.com/in/ton-profil" target="_blank">linkedin.com/in/ton-profil</a></li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Justin Akue. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
